@@ -25,8 +25,7 @@ As a **Student Developer** chillin' in Uttarakhand, India 🏔️<br/>Hyped abou
 | ![][h-backend]   | ![][backend-nodejs] ![][backend-express]                                                                                                                              |
 | ![][h-database]  | ![][db-postgresql] ![][db-mysql] ![][db-mongodb] ![][db-sqlite] ![][db-prisma]                                                                                    |
 | ![][h-design]    | ![][design-figma] ![][design-framer]                                                                                                                                  |
-| ![][h-ide]       | ![][ide-vscode] ![][ide-antigravity] ![][ide-codespaces]                                                                                                              |
-| ![][h-tools]     | ![][tools-git] ![][tools-github] ![][tools-intellij] ![][tools-postman] ![][tools-anaconda]                                                                           |
+| ![][h-tools]     | ![][tools-git] ![][tools-github] ![][tools-postman] ![][ide-vscode] ![][ide-antigravity] ![][ide-codespaces]                                                          |
 | ![][h-other]     | ![][other-chatgpt] ![][other-claude] ![][other-ollama] ![][other-notion]                                                                                              |
 
 ### ⭐️ Projects
@@ -92,9 +91,7 @@ Hit me up anytime and come vibe with my projects. Let's build some cool stuff to
 [ide-codespaces]: https://img.shields.io/badge/-Codespaces-000?style=flat-square&logoColor=white&logo=github
 [tools-git]: https://img.shields.io/badge/-Git-000?style=flat-square&logoColor=white&logo=git
 [tools-github]: https://img.shields.io/badge/-GitHub-000?style=flat-square&logoColor=white&logo=github
-[tools-intellij]: https://img.shields.io/badge/-IntelliJ_IDEA-000?style=flat-square&logoColor=white&logo=intellijidea
 [tools-postman]: https://img.shields.io/badge/-Postman-000?style=flat-square&logoColor=white&logo=postman
-[tools-anaconda]: https://img.shields.io/badge/-Anaconda-000?style=flat-square&logoColor=white&logo=anaconda
 [other-chatgpt]: https://img.shields.io/badge/-ChatGPT-000?style=flat-square&logoColor=white&logo=openai
 [other-claude]: https://img.shields.io/badge/-Claude-000?style=flat-square&logoColor=white&logo=anthropic
 [other-ollama]: https://img.shields.io/badge/-Ollama-000?style=flat-square&logoColor=white&logo=ollama
@@ -104,7 +101,6 @@ Hit me up anytime and come vibe with my projects. Let's build some cool stuff to
 [h-backend]: https://img.shields.io/badge/-BACKEND-000?style=flat-square
 [h-database]: https://img.shields.io/badge/-DATABASE-000?style=flat-square
 [h-design]: https://img.shields.io/badge/-DESIGN-000?style=flat-square
-[h-ide]: https://img.shields.io/badge/-IDE-000?style=flat-square
 [h-tools]: https://img.shields.io/badge/-TOOLS-000?style=flat-square
 [h-other]: https://img.shields.io/badge/-OTHER-000?style=flat-square
 
