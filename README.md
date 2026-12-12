@@ -21,7 +21,7 @@ As a **Student Developer** chillin' in Uttarakhand, India 🏔️<br/>Hyped abou
 
 | ![][h-languages] | ![][lang-java] ![][lang-javascript] ![][lang-python] ![][lang-html] ![][lang-css]                                                                                     |
 | :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![][h-frontend]  | ![][frontend-react] ![][frontend-vite] ![][frontend-tailwind]                                                                                                         |
+| ![][h-frontend]  | ![][frontend-react] ![][frontend-vite] ![][frontend-tailwind] ![][frontend-redux]                                                                                  |
 | ![][h-backend]   | ![][backend-nodejs] ![][backend-express]                                                                                                                              |
 | ![][h-database]  | ![][db-postgresql] ![][db-mysql] ![][db-mongodb]                                                                                                                      |
 | ![][h-design]    | ![][design-figma] ![][design-framer]                                                                                                                                  |
@@ -77,6 +77,7 @@ Hit me up anytime and come vibe with my projects. Let's build some cool stuff to
 [frontend-react]: https://img.shields.io/badge/-React-000?style=flat-square&logoColor=white&logo=react
 [frontend-vite]: https://img.shields.io/badge/-Vite-000?style=flat-square&logoColor=white&logo=vite
 [frontend-tailwind]: https://img.shields.io/badge/-TailwindCSS-000?style=flat-square&logoColor=white&logo=tailwindcss
+[frontend-redux]: https://img.shields.io/badge/-Redux_Toolkit-000?style=flat-square&logoColor=white&logo=redux
 [backend-nodejs]: https://img.shields.io/badge/-Node.js-000?style=flat-square&logoColor=white&logo=node.js
 [backend-express]: https://img.shields.io/badge/-Express-000?style=flat-square&logoColor=white&logo=express
 [db-postgresql]: https://img.shields.io/badge/-PostgreSQL-000?style=flat-square&logoColor=white&logo=postgresql
