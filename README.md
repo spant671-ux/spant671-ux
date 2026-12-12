@@ -24,7 +24,7 @@ As a **Student Developer** chillin' in Uttarakhand, India 🏔️<br/>Hyped abou
 | ![][h-frontend]  | ![][frontend-react] ![][frontend-vite] ![][frontend-tailwind] ![][frontend-redux]                                                                                  |
 | ![][h-backend]   | ![][backend-nodejs] ![][backend-express]                                                                                                                              |
 | ![][h-database]  | ![][db-postgresql] ![][db-mysql] ![][db-mongodb] ![][db-sqlite] ![][db-prisma]                                                                                    |
-| ![][h-design]    | ![][design-figma] ![][design-framer]                                                                                                                                  |
+| ![][h-design]    | ![][design-figma] ![][design-framer] ![][design-stitch]                                                                                                             |
 | ![][h-tools]     | ![][tools-git] ![][tools-github] ![][tools-postman] ![][ide-vscode] ![][ide-antigravity] ![][ide-codespaces]                                                          |
 | ![][h-other]     | ![][other-chatgpt] ![][other-claude] ![][other-ollama] ![][other-notion]                                                                                              |
 
@@ -86,6 +86,7 @@ Hit me up anytime and come vibe with my projects. Let's build some cool stuff to
 [db-prisma]: https://img.shields.io/badge/-Prisma-000?style=flat-square&logoColor=white&logo=prisma
 [design-figma]: https://img.shields.io/badge/-Figma-000?style=flat-square&logoColor=white&logo=figma
 [design-framer]: https://img.shields.io/badge/-Framer-000?style=flat-square&logoColor=white&logo=framer
+[design-stitch]: https://img.shields.io/badge/-Google_Stitch-000?style=flat-square&logoColor=white&logo=google
 [ide-vscode]: https://img.shields.io/badge/-VS_Code-000?style=flat-square&logoColor=white&logo=visualstudiocode
 [ide-antigravity]: https://img.shields.io/badge/-Antigravity-000?style=flat-square&logoColor=white&logo=google
 [ide-codespaces]: https://img.shields.io/badge/-Codespaces-000?style=flat-square&logoColor=white&logo=github
